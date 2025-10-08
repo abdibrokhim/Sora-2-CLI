@@ -47,10 +47,13 @@ Create a 4-second 720p clip with Sora 2:
 ```bash
 python main.py create \
   --model sora-2 \
-  --prompt "A guy does a backflip" \
+  --prompt "A cat does a backflip" \
   --size 1280x720 \
   --seconds 4
 ```
+
+![Cat Backflip](/cat-backflip.mp4)
+![Crosswalk and Car](/car-crosswalk.mp4)
 
 Create an image-guided clip (first frame from an image):
 
